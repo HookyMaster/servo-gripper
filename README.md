@@ -6,7 +6,7 @@
 
 ## 下载
 
-**[舵机机械爪.3mf](https://github.com/HookyMaster/servo-gripper/releases/download/v1.0.0/%E8%88%B5%E6%9C%BA%E6%9C%BA%E6%A2%B0%E7%88%AA.3mf)**（Bambu Studio 工程，含打印盘摆放与切片参数）
+**[servo-gripper.3mf](https://github.com/HookyMaster/servo-gripper/releases/download/v1.0.0/servo-gripper.3mf)**（Bambu Studio 工程，含打印盘摆放与切片参数；原始文件名为「舵机机械爪.3mf」）
 
 历史版本见 [Releases](https://github.com/HookyMaster/servo-gripper/releases)。
 
