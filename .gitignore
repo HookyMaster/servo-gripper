@@ -1,0 +1,5 @@
+# 3mf 打印文件通过 GitHub Release 分发，不进仓库
+*.3mf
+
+# 建模截图原始文件，已提交为 docs/model.png
+/舵机机械爪-建模.png
